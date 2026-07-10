@@ -1,0 +1,68 @@
+import type { Comment } from "../types";
+
+export const comments: Comment[] = [
+  {
+    id: "comment-1",
+    contentId: "post-1",
+    authorId: "user-2",
+    body: "저도 똑같은 고민했었는데 통세척하고 나서 냄새 확 줄었어요!",
+    createdAt: "2026-07-05T10:02:00",
+    likeCount: 4,
+  },
+  {
+    id: "comment-2",
+    contentId: "post-1",
+    authorId: "user-3",
+    body: "세제 넣는 통도 분리해서 닦아주세요. 거기도 곰팡이 잘 생겨요.",
+    createdAt: "2026-07-05T10:45:00",
+    likeCount: 2,
+  },
+  {
+    id: "comment-3",
+    contentId: "post-2",
+    authorId: "user-6",
+    body: "저희 회사는 협조 결재자까지 넣어야 반려가 안 나더라고요. 팀 규정 한 번 다시 확인해보세요.",
+    createdAt: "2026-07-05T12:10:00",
+    likeCount: 1,
+  },
+  {
+    id: "comment-4",
+    contentId: "post-3",
+    authorId: "user-5",
+    body: "신림역 3번 출구 쪽 빨래방 24시간 운영이에요!",
+    createdAt: "2026-07-04T22:40:00",
+    likeCount: 5,
+  },
+  {
+    id: "comment-5",
+    contentId: "post-4",
+    authorId: "user-6",
+    body: "베이킹소다+식초 진짜 효과 좋아요. 정기적으로 하니까 냄새가 아예 안 나요.",
+    createdAt: "2026-07-04T19:05:00",
+    likeCount: 3,
+  },
+  {
+    id: "comment-6",
+    contentId: "post-6",
+    authorId: "user-2",
+    body: "저희 집은 임대인이 부담하기로 계약서에 명시돼 있어서 관리사무소에 바로 확인했어요.",
+    createdAt: "2026-07-03T10:40:00",
+    likeCount: 2,
+  },
+  {
+    id: "comment-7",
+    contentId: "post-8",
+    authorId: "user-6",
+    body: "저도 그런 적 있는데 사진 여러 장 한 번에 보내면 그럴 때가 많더라고요!",
+    createdAt: "2026-07-06T11:50:00",
+    likeCount: 3,
+  },
+  {
+    id: "comment-8",
+    contentId: "post-9",
+    authorId: "user-3",
+    body: "카카오톡 캐시 삭제도 도움 많이 돼요~ 설정에 들어가서 지워보세요.",
+    createdAt: "2026-07-06T14:30:00",
+    likeCount: 2,
+  },
+];

@@ -1,0 +1,48 @@
+import type { SharingItem } from "../types";
+
+export const sharingItems: SharingItem[] = [
+  {
+    id: "sharing-1",
+    category: "가구",
+    title: "책상, 스탠드, 행거 무상 나눔합니다",
+    description: "이사 가면서 정리하는 물건이에요. 상태 좋고 직거래만 가능합니다. 선착순 댓글 주세요!",
+    authorId: "user-1",
+    neighborhood: "관악구 신림동",
+    createdAt: "2026-07-05T08:30:00",
+    status: "나눔중",
+    likeCount: 12,
+  },
+  {
+    id: "sharing-2",
+    category: "가전",
+    title: "미사용 전기포트 나눔합니다",
+    description: "선물 받았는데 이미 있어서요. 박스 미개봉이고 필요하신 분 편하게 댓글 주세요.",
+    authorId: "user-2",
+    neighborhood: "강남구 역삼동",
+    createdAt: "2026-07-04T20:15:00",
+    status: "나눔중",
+    likeCount: 8,
+  },
+  {
+    id: "sharing-3",
+    category: "도서",
+    title: "자취 요리책 3권 나눔 완료했어요",
+    description: "필요하신 분께 잘 전달했습니다. 관심 가져주셔서 감사해요!",
+    authorId: "user-4",
+    neighborhood: "마포구 합정동",
+    createdAt: "2026-07-03T13:00:00",
+    status: "나눔완료",
+    likeCount: 5,
+  },
+  {
+    id: "sharing-4",
+    category: "의류",
+    title: "겨울 코트 나눔합니다 (프리사이즈)",
+    description: "세탁 완료했고 상태 좋아요. 직거래 위주로 생각하고 있습니다.",
+    authorId: "user-5",
+    neighborhood: "서초구 서초동",
+    createdAt: "2026-07-02T18:40:00",
+    status: "나눔중",
+    likeCount: 3,
+  },
+];
