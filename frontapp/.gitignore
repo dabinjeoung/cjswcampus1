@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# Env files (Supabase URL/anon key — anon key is public-safe but keep out of git anyway)
+.env
+.env.local
+.env.*.local
+
 # Expo local dev cache (machine-specific, not needed since this is a Vite web app)
 .expo/
 
